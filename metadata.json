@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Dental",
+  "description": "A premium modern dental clinic website featuring comprehensive services, team profiles, interactive booking, and full English/Arabic multilingual support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
